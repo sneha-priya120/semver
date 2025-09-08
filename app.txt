@@ -1,1 +1,1 @@
-New feature in V1.1.0
+Bug fix in V1.1.1
